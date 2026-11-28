@@ -21,3 +21,34 @@ Worktable       0	        0
 Invoices	   13	       2674
 Worktable    	0	         0
 كل ال physical reads =0 معناها انه مراحش خالص للديسك 
+
+
+## task 7 :
+7.1 : before : Logical reads=> 1006
+      after :  Logical reads=>13
+
+7.2: before: logical reads=>577
+     after:  logical reads => 76
+
+7.3: before: logical reads=>1267
+     after:  logical reads => 20
+
+7.4: before: logical reads=>130937
+     after:  logical reads => 4
+
+7.5: before: logical reads=>728
+     after:  logical reads => 6
+
+7.5: before: logical reads=>728
+     after:  logical reads => 6
+
+
+7.6: before: logical reads=>1009
+     after:  logical reads => 3
+
+7.6: before: logical reads=>1267
+7.6:  after:  logical reads => 18
+
+7.6: before: logical reads=>1267
+     after:  logical reads => 18
+
